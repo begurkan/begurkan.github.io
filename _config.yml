@@ -1,8 +1,24 @@
-title: Just the Docs Template
-description: A starter template for a Jeykll site using the Just the Docs theme!
-theme: just-the-docs
+title: "Baris Erdem Gurkan"
+subtitle: "Oracle Database Administrator"
 
-url: https://just-the-docs.github.io
+description: "Oracle Database, SQL, Linux and Technology"
 
-aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+url: "https://kullaniciadi.github.io"
+baseurl: ""
+
+locale: "en-US"
+
+remote_theme: "mmistakes/minimal-mistakes"
+minimal_mistakes_skin: "default"
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+
+search: true
+
+author:
+  name: "Baris Erdem Gurkan"
+  bio: "Oracle Database Administrator"
+  location: "Munich, Germany"
+  avatar: "/assets/images/profile.jpg"
