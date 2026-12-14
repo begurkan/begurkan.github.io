@@ -1,9 +1,21 @@
 main:
-  - title: "Posts"
-    url: /posts/
+  - title: "Home"
+    url: /
+
+  - title: "About Me"
+    url: /about/
+
+  - title: "Oracle DBA"
+    url: /oracle/
+
+  - title: "SQL"
+    url: /sql/
+
+  - title: "Linux"
+    url: /linux/
+
+  - title: "Certifications"
+    url: /certifications/
+
   - title: "Categories"
     url: /categories/
-  - title: "Tags"
-    url: /tags/
-  - title: "About"
-    url: /about/
